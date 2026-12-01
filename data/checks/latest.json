@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:48:00Z",
+ "generated": "2026-12-01T07:49:34Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
@@ -14,12 +14,17 @@
     "repo": 877,
     "source_in_scope": 887
    },
-   "check_id": "de-recht-nrw-20261130T070042Z",
+   "check_id": "de-recht-nrw-20261201T070045Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-11-30T07:01:11Z",
-   "flags": [],
+   "finished": "2026-12-01T07:01:14Z",
+   "flags": [
+    {
+     "detail": "13 acts new or changed at the source over 7 days ago are not here yet",
+     "flag": "publish-lag"
+    }
+   ],
    "gap": 17,
    "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (0 pages read)",
    "outcome": "no-change",
@@ -38,7 +43,7 @@
    },
    "snapshot": "2026-11-25",
    "source": "recht-nrw",
-   "started": "2026-11-30T07:00:42Z",
+   "started": "2026-12-01T07:00:45Z",
    "unexplained": 0,
    "verify": null
   }
