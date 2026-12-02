@@ -1,0 +1,21 @@
+{
+ "corpus": "de/north-rhine-westphalia/acts",
+ "path": "germany/north-rhine-westphalia/acts",
+ "acts": 873,
+ "future_branch": "zukunft",
+ "publisher": "Ministerium des Innern des Landes Nordrhein-Westfalen (RECHT.NRW)",
+ "name": "North Rhine-Westphalia",
+ "code": "DE-NW",
+ "language": "de",
+ "coverage": "873 acts, 1037 dated versions from 1961-10-26 to 2026-10-30",
+ "history": "in-force",
+ "history_from": "1961-10-26",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Ministerium des Innern des Landes Nordrhein-Westfalen (RECHT.NRW).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/par-0*([0-9]+[a-z]?)\\.md",
+  "cites": "§ ?{n}([^0-9a-z]|$)"
+ }
+}
