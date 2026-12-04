@@ -1,84 +1,54 @@
 {
- "generated": "2026-12-03T07:49:04Z",
+ "generated": "2026-12-04T07:47:53Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
-    "current": 854,
+    "current": 853,
     "gone": 0,
     "held": 877,
     "newest_at_source": "https://recht.nrw.de/lrgv/rechtsverordnung/01082027-ausbildungs-und-pruefungsordnung-fuer-die-gymnasiale-oberstufe-und",
     "newest_in_repo": "verordnung-ueber-die-gewaehrung-von-erschwerniszulagen",
-    "pending": 23,
+    "pending": 24,
     "repo": 877,
-    "source_in_scope": 888
+    "source_in_scope": 889
    },
-   "check_id": "de-recht-nrw-20261203T070123Z",
+   "check_id": "de-recht-nrw-20261204T070056Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-03T07:02:35Z",
+   "finished": "2026-12-04T07:01:30Z",
    "flags": [
     {
      "detail": "16 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 34,
-   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (17 pages read)",
+   "gap": 36,
+   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (2 pages read)",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 29,
+   "requests": 14,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-agrar-22-vap-22-agrd",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelt-22-vap-u-22",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelttechnischer-dienst-21-vap",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-verwaltungsdienst-12-apovd12",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-werkdienst-apowd",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsverordnung-vollzugs-und-verwaltungsdienst-21-avo-vvd-21",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-lwpg-belastungsausgleichsrechtsverordnung-lwpvo",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-rechtspflegerausbildungsordnung-rpflao",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-ausbildung-und-pruefung-amtlicher",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-der-justizfachwirtinnen",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-den-archivdienst",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-aemtergruppe-1",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der-0",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-0",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-1",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-fachlehrerinnen"
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-belastungsausgleichsverordnung-elternbeitragsfreiheit-bagvo-ebf"
     ],
     "changed": [],
     "removed": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/01102026-ausbildungs-und-pruefungsverordnung-umwelttechnischer-dienst-21-vap",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/06072017-verordnung-ueber-die-ausbildung-und-pruefung-fuer-den-archivdienst",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/08082024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/08082024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der-0",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/08092026-ausbildungsverordnung-vollzugs-und-verwaltungsdienst-21-avo-vvd-21",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-ausbildungs-und-pruefungsverordnung-agrar-22-vap-22-agrd",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-ausbildungs-und-pruefungsverordnung-umwelt-22-vap-u-22",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-verordnung-ueber-ausbildung-und-pruefung-amtlicher",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/12062024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/14092024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/24032016-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/25092026-rechtspflegerausbildungsordnung-rpflao",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/28012026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-fachlehrerinnen",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/28052021-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-0",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/28122023-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-aemtergruppe-0",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/31082024-verordnung-ueber-die-ausbildung-und-pruefung-der-justizfachwirtinnen"
+     "https://recht.nrw.de/lrgv/rechtsverordnung/01012014-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der"
     ]
    },
-   "snapshot": "2026-12-02",
+   "snapshot": "2026-12-04",
    "source": "recht-nrw",
-   "started": "2026-12-03T07:01:23Z",
+   "started": "2026-12-04T07:00:56Z",
    "unexplained": 0,
    "verify": null
   }
