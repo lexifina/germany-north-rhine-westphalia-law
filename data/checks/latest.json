@@ -1,54 +1,57 @@
 {
- "generated": "2026-12-04T07:47:53Z",
+ "generated": "2026-12-05T07:48:09Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
-    "current": 853,
+    "current": 851,
     "gone": 0,
     "held": 877,
     "newest_at_source": "https://recht.nrw.de/lrgv/rechtsverordnung/01082027-ausbildungs-und-pruefungsordnung-fuer-die-gymnasiale-oberstufe-und",
     "newest_in_repo": "verordnung-ueber-die-gewaehrung-von-erschwerniszulagen",
-    "pending": 24,
+    "pending": 26,
     "repo": 877,
     "source_in_scope": 889
    },
-   "check_id": "de-recht-nrw-20261204T070056Z",
+   "check_id": "de-recht-nrw-20261205T070005Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-04T07:01:30Z",
+   "finished": "2026-12-05T07:00:41Z",
    "flags": [
     {
      "detail": "16 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 36,
-   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (2 pages read)",
+   "gap": 38,
+   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (3 pages read)",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 14,
+   "requests": 15,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-belastungsausgleichsverordnung-elternbeitragsfreiheit-bagvo-ebf"
+     "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-gewerberechtsverordnung-gewrv",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-von"
     ],
     "changed": [],
     "removed": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/01012014-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der"
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/24072019-verordnung-zur-uebertragung-von-ermaechtigungen-zur-regelung-von",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-von"
     ]
    },
    "snapshot": "2026-12-04",
    "source": "recht-nrw",
-   "started": "2026-12-04T07:00:56Z",
+   "started": "2026-12-05T07:00:05Z",
    "unexplained": 0,
    "verify": null
   }
