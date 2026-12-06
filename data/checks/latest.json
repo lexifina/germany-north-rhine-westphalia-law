@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T07:48:09Z",
+ "generated": "2026-12-06T07:51:54Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
@@ -14,11 +14,11 @@
     "repo": 877,
     "source_in_scope": 889
    },
-   "check_id": "de-recht-nrw-20261205T070005Z",
+   "check_id": "de-recht-nrw-20261206T070143Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-05T07:00:41Z",
+   "finished": "2026-12-06T07:02:12Z",
    "flags": [
     {
      "detail": "16 acts new or changed at the source over 7 days ago are not here yet",
@@ -26,32 +26,24 @@
     }
    ],
    "gap": 38,
-   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (3 pages read)",
-   "outcome": "changed",
+   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (0 pages read)",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 15,
+   "requests": 12,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-gewerberechtsverordnung-gewrv",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-von"
-    ],
+    "added": [],
     "changed": [],
-    "removed": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/24072019-verordnung-zur-uebertragung-von-ermaechtigungen-zur-regelung-von",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-von"
-    ]
+    "removed": []
    },
    "snapshot": "2026-12-04",
    "source": "recht-nrw",
-   "started": "2026-12-05T07:00:05Z",
+   "started": "2026-12-06T07:01:43Z",
    "unexplained": 0,
    "verify": null
   }
