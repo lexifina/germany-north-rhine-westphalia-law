@@ -32,7 +32,7 @@ The provisions that changed between two versions are credited to the amending ac
 
 ## How it is built
 
-Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model (Claude) wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
+Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
 
 Each RECHT.NRW page becomes one file per provision. Headings of Teile and Abschnitte stand where the portal prints them, at the end of the provision before. Footnotes are left out; tables are one line per row, cells separated by ` | `.
 
