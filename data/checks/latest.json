@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T07:44:12Z",
+ "generated": "2026-12-11T07:49:40Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
@@ -12,38 +12,41 @@
     "newest_in_repo": "verordnung-ueber-die-gewaehrung-von-erschwerniszulagen",
     "pending": 26,
     "repo": 877,
-    "source_in_scope": 889
+    "source_in_scope": 891
    },
-   "check_id": "de-recht-nrw-20261210T070003Z",
+   "check_id": "de-recht-nrw-20261211T070319Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-10T07:00:32Z",
+   "finished": "2026-12-11T07:03:53Z",
    "flags": [
     {
-     "detail": "16 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "33 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 38,
-   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (0 pages read)",
-   "outcome": "no-change",
+   "gap": 40,
+   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (2 pages read)",
+   "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 12,
+   "requests": 14,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-laufbahnverordnung-feuerwehr-lvofeu",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-mid-aufgabenuebertragungsverordnung-mid-auevo"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-04",
+   "snapshot": "2026-12-11",
    "source": "recht-nrw",
-   "started": "2026-12-10T07:00:03Z",
+   "started": "2026-12-11T07:03:19Z",
    "unexplained": 0,
    "verify": null
   }
