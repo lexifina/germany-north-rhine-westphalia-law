@@ -1,31 +1,31 @@
 {
- "generated": "2026-12-11T07:49:40Z",
+ "generated": "2026-12-12T07:46:26Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
-    "current": 851,
+    "current": 849,
     "gone": 0,
     "held": 877,
     "newest_at_source": "https://recht.nrw.de/lrgv/rechtsverordnung/01082027-ausbildungs-und-pruefungsordnung-fuer-die-gymnasiale-oberstufe-und",
     "newest_in_repo": "verordnung-ueber-die-gewaehrung-von-erschwerniszulagen",
-    "pending": 26,
+    "pending": 28,
     "repo": 877,
     "source_in_scope": 891
    },
-   "check_id": "de-recht-nrw-20261211T070319Z",
+   "check_id": "de-recht-nrw-20261212T070005Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-11T07:03:53Z",
+   "finished": "2026-12-12T07:00:39Z",
    "flags": [
     {
-     "detail": "33 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "35 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 40,
+   "gap": 42,
    "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (2 pages read)",
    "outcome": "changed",
    "published": {
@@ -38,15 +38,18 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-laufbahnverordnung-feuerwehr-lvofeu",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-mid-aufgabenuebertragungsverordnung-mid-auevo"
+     "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-egrundakten-einfuehrungsverordnung-nrw-egruvo-nrw",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-landesverordnung-freiwillige-feuerwehr-voff-nrw"
     ],
     "changed": [],
-    "removed": []
+    "removed": [
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02102026-egrundakten-einfuehrungsverordnung-nrw-egruvo-nrw",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/27052017-verordnung-ueber-das-ehrenamt-den-freiwilligen-feuerwehren-im-land"
+    ]
    },
    "snapshot": "2026-12-11",
    "source": "recht-nrw",
-   "started": "2026-12-11T07:03:19Z",
+   "started": "2026-12-12T07:00:05Z",
    "unexplained": 0,
    "verify": null
   }
