@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### RECHT.NRW (Ministry of the Interior of North Rhine-Westphalia) · `germany/north-rhine-westphalia/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-12 07:00 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-13 07:03 UTC**.
 - Acts held here: 877; current at the source: 849; changed at the source since the version held here: 28; no longer at the source: 0.
 - Not published: 42 (new at the source, not published here yet: 13, in force later: 1, changed at the source since the version held here: 28); with no reason: 0.
 
