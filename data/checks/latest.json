@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T07:49:33Z",
+ "generated": "2026-12-14T07:45:01Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
@@ -14,11 +14,11 @@
     "repo": 877,
     "source_in_scope": 891
    },
-   "check_id": "de-recht-nrw-20261213T070323Z",
+   "check_id": "de-recht-nrw-20261214T065857Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-13T07:03:52Z",
+   "finished": "2026-12-14T06:59:26Z",
    "flags": [
     {
      "detail": "37 acts new or changed at the source over 7 days ago are not here yet",
@@ -43,7 +43,7 @@
    },
    "snapshot": "2026-12-11",
    "source": "recht-nrw",
-   "started": "2026-12-13T07:03:23Z",
+   "started": "2026-12-14T06:58:57Z",
    "unexplained": 0,
    "verify": null
   }
