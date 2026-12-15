@@ -1,13 +1,13 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
- "checked_against_official_source": "2026-12-14",
+ "checked_against_official_source": "2026-12-15",
  "totals": {
   "acts": 877,
   "by_status": {
-   "current": 849,
-   "pending-change": 28,
+   "current": 848,
+   "pending-change": 29,
    "stale": 0,
    "unverified": 0,
    "source-unavailable": 0
@@ -18,8 +18,8 @@
    "source": "recht-nrw",
    "name": "RECHT.NRW (Ministry of the Interior of North Rhine-Westphalia)",
    "state": "available",
-   "last_successful_check": "2026-12-14",
-   "last_successful_contact": "2026-12-14"
+   "last_successful_check": "2026-12-15",
+   "last_successful_contact": "2026-12-15"
   }
  ]
 }
