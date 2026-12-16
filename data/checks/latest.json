@@ -1,62 +1,55 @@
 {
- "generated": "2026-12-15T07:53:34Z",
+ "generated": "2026-12-16T07:45:58Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
-    "current": 848,
+    "current": 847,
     "gone": 0,
     "held": 877,
     "newest_at_source": "https://recht.nrw.de/lrgv/rechtsverordnung/01082027-ausbildungs-und-pruefungsordnung-fuer-die-gymnasiale-oberstufe-und",
     "newest_in_repo": "verordnung-ueber-die-gewaehrung-von-erschwerniszulagen",
-    "pending": 29,
+    "pending": 30,
     "repo": 877,
-    "source_in_scope": 900
+    "source_in_scope": 902
    },
-   "check_id": "de-recht-nrw-20261215T070413Z",
+   "check_id": "de-recht-nrw-20261216T065944Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-15T07:05:07Z",
+   "finished": "2026-12-16T07:00:21Z",
    "flags": [
     {
      "detail": "37 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 52,
-   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (10 pages read)",
+   "gap": 55,
+   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (3 pages read)",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 22,
+   "requests": 15,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "https://recht.nrw.de/lrgv/gesetz/01012025-verwaltungsverfahrensgesetz-fuer-das-land-nordrhein-westfalen",
-     "https://recht.nrw.de/lrgv/gesetz/01012027-landesaltersgeldgesetz-laltgg-nrw",
-     "https://recht.nrw.de/lrgv/gesetz/01072016-gesetz-ueber-die-anwendung-beamten-und-besoldungsrechtlicher-vorschriften-auf",
-     "https://recht.nrw.de/lrgv/gesetz/15122026-belastungsausgleichsgesetz-mags-bag-mags",
-     "https://recht.nrw.de/lrgv/gesetz/15122026-berichts-und-dokumentationspflichtenaussetzungsgesetz-nrw-bdag-nrw",
-     "https://recht.nrw.de/lrgv/gesetz/15122026-kommunales-regelbefreiungsgesetz-kommbefrg",
-     "https://recht.nrw.de/lrgv/gesetz/15122026-schriftformaufhebungsgesetz-nrw-sag-nrw",
-     "https://recht.nrw.de/lrgv/gesetz/30122023-gesetz-ueber-die-evaluierung-der-auswirkungen-des-gesetzes-zur-aenderung-des",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-besoldungszustaendigkeitsverordnung-nrw-beszvo-nrw",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-erschwerniszulagenverordnung-ezulvo"
+     "https://recht.nrw.de/lrgv/gesetz/15122026-landesbesoldungsgesetz-lbesg-nrw",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-verordnung-ueber-die-aufteilung-und-auszahlung-des-gemeindeanteils",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-verordnung-ueber-die-aufteilung-und-auszahlung-des-gemeindeanteils-0"
     ],
     "changed": [],
     "removed": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/20122024-verordnung-zur-bestimmung-der-besoldungsfestsetzungsbehoerden-des"
+     "https://recht.nrw.de/lrgv/gesetz/04082026-landesbesoldungsgesetz-lbesg-nrw"
     ]
    },
    "snapshot": "2026-12-15",
    "source": "recht-nrw",
-   "started": "2026-12-15T07:04:13Z",
+   "started": "2026-12-16T06:59:44Z",
    "unexplained": 0,
    "verify": null
   }
