@@ -1,55 +1,89 @@
 {
- "generated": "2026-12-16T07:45:58Z",
+ "generated": "2026-12-17T07:52:21Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
-    "current": 847,
+    "current": 830,
     "gone": 0,
     "held": 877,
     "newest_at_source": "https://recht.nrw.de/lrgv/rechtsverordnung/01082027-ausbildungs-und-pruefungsordnung-fuer-die-gymnasiale-oberstufe-und",
     "newest_in_repo": "verordnung-ueber-die-gewaehrung-von-erschwerniszulagen",
-    "pending": 30,
+    "pending": 47,
     "repo": 877,
-    "source_in_scope": 902
+    "source_in_scope": 906
    },
-   "check_id": "de-recht-nrw-20261216T065944Z",
+   "check_id": "de-recht-nrw-20261217T070456Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-16T07:00:21Z",
+   "finished": "2026-12-17T07:06:17Z",
    "flags": [
     {
      "detail": "37 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 55,
-   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (3 pages read)",
+   "gap": 76,
+   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (21 pages read)",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 15,
+   "requests": 33,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "https://recht.nrw.de/lrgv/gesetz/15122026-landesbesoldungsgesetz-lbesg-nrw",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-verordnung-ueber-die-aufteilung-und-auszahlung-des-gemeindeanteils",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-verordnung-ueber-die-aufteilung-und-auszahlung-des-gemeindeanteils-0"
+     "https://recht.nrw.de/lrgv/gesetz/15122026-gesetz-zur-durchfuehrung-der-marktueberwachung-harmonisierter-bauprodukte",
+     "https://recht.nrw.de/lrgv/gesetz/15122026-landesausfuehrungsgesetz-zum-sozialgesetzbuch-zwoelftes-buch-sgb-xii",
+     "https://recht.nrw.de/lrgv/gesetz/15122026-schulgesetz-nrw-schulg",
+     "https://recht.nrw.de/lrgv/gesetz/15122026-wohn-und-teilhabegesetz",
+     "https://recht.nrw.de/lrgv/gesetz/16122026-abgeordnetengesetz-des-landes-nordrhein-westfalen",
+     "https://recht.nrw.de/lrgv/gesetz/16122026-landeskrebsregistergesetz-lkrg-nrw",
+     "https://recht.nrw.de/lrgv/gesetz/16122026-stiftungsgesetz-nrw-stiftg-nrw",
+     "https://recht.nrw.de/lrgv/gesetz/16122026-versorgungswerksgesetz-nrw-vltg-nrw",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsordnung-fuer-familienpflegerinnen-und",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-fuer-rettungssanitaeterinnen-und",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-vermessung-lg-21-vapv-21",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-allgemeiner-vollzugsdienst-apoavollzd",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsverordnung-zweites-einstiegsamt-der-laufbahngruppe-1-des",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-durchfuehrungsverordnung-zum-gesetz-ueber-die-oeffentlich-bestellten",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-pruefverordnung-pruefvo-nrw",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-aemtergruppe",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-staatlich-anerkannte-sachverstaendige-nach-der",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/15122026-arbeitszeitverordnung-feuerwehr-azvofeu",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/15122026-verordnung-ueber-die-zustaendigkeit-fuer-die-verfolgung-und-ahndung",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/16122026-pruefungs-und-schlichtungsverordnung-psvo"
     ],
     "changed": [],
     "removed": [
-     "https://recht.nrw.de/lrgv/gesetz/04082026-landesbesoldungsgesetz-lbesg-nrw"
+     "https://recht.nrw.de/lrgv/gesetz/01012026-landesausfuehrungsgesetz-zum-sozialgesetzbuch-zwoelftes-buch-sgb-xii",
+     "https://recht.nrw.de/lrgv/gesetz/01072023-stiftungsgesetz-fuer-das-land-nordrhein-westfalen-stiftungsgesetz-nrw-stiftg",
+     "https://recht.nrw.de/lrgv/gesetz/01082026-schulgesetz-nrw-schulg",
+     "https://recht.nrw.de/lrgv/gesetz/31122025-abgeordnetengesetz-des-landes-nordrhein-westfalen",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/01032025-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/01072023-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/01092026-ausbildungsverordnung-zweites-einstiegsamt-der-laufbahngruppe-1-des",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/01092026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-aemtergruppe",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/03052024-verordnung-ueber-die-zustaendigkeit-fuer-die-verfolgung-und-ahndung",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/04052022-ausbildungs-und-pruefungsverordnung-fuer-rettungssanitaeterinnen-und",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/09012024-durchfuehrungsverordnung-zum-gesetz-ueber-die-oeffentlich-bestellten",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/19022022-ausbildungs-und-pruefungsordnung-fuer-familienpflegerinnen-und",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/19022022-verordnung-ueber-die-arbeitszeit-der-beamtinnen-und-beamten-des",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/26072024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/26112024-verordnung-ueber-die-pruefung-technischer-anlagen-und-wiederkehrende",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/26112024-verordnung-ueber-staatlich-anerkannte-sachverstaendige-nach-der",
+     "https://recht.nrw.de/lrgv/rechtsverordnung/28112025-pruefungs-und-schlichtungsverordnung-psvo"
     ]
    },
-   "snapshot": "2026-12-15",
+   "snapshot": "2026-12-16",
    "source": "recht-nrw",
-   "started": "2026-12-16T06:59:44Z",
+   "started": "2026-12-17T07:04:56Z",
    "unexplained": 0,
    "verify": null
   }
