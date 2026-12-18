@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Nordrhein-Westfalen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-17 07:06 UTC, RECHT.NRW (Ministerium des Innern des Landes Nordrhein-Westfalen): 33 Adressen gelesen; 21 hinzugefügt, 0 geändert, 17 entfernt; Änderungen gefunden; 76 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `publish-lag`.
+**Letzte Prüfung:** 2026-12-18 07:04 UTC, RECHT.NRW (Ministerium des Innern des Landes Nordrhein-Westfalen): 13 Adressen gelesen; 1 hinzugefügt, 0 geändert, 0 entfernt; Änderungen gefunden; 77 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `publish-lag`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [RECHT.NRW (Ministerium des Innern des Landes Nordrhein-Westfalen)](https://recht.nrw.de) | `<act>/` | täglich | 2026-12-17 07:06 UTC | Änderungen gefunden | beobachtet |
+| [RECHT.NRW (Ministerium des Innern des Landes Nordrhein-Westfalen)](https://recht.nrw.de) | `<act>/` | täglich | 2026-12-18 07:04 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-18 07:03](checks/2026-12.md#de-recht-nrw-20261218t070346z) | recht-nrw | 13 | 1 | 0 | 0 | 77 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-17 07:04](checks/2026-12.md#de-recht-nrw-20261217t070456z) | recht-nrw | 33 | 21 | 0 | 17 | 76 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-16 06:59](checks/2026-12.md#de-recht-nrw-20261216t065944z) | recht-nrw | 15 | 3 | 0 | 1 | 55 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-15 07:04](checks/2026-12.md#de-recht-nrw-20261215t070413z) | recht-nrw | 22 | 10 | 0 | 1 | 52 (0) | Änderungen gefunden `publish-lag` | — |
