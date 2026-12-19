@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T07:49:26Z",
+ "generated": "2026-12-19T07:46:12Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
@@ -12,20 +12,20 @@
     "newest_in_repo": "verordnung-ueber-die-gewaehrung-von-erschwerniszulagen",
     "pending": 47,
     "repo": 877,
-    "source_in_scope": 907
+    "source_in_scope": 908
    },
-   "check_id": "de-recht-nrw-20261218T070346Z",
+   "check_id": "de-recht-nrw-20261219T070023Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-18T07:04:18Z",
+   "finished": "2026-12-19T07:01:38Z",
    "flags": [
     {
-     "detail": "37 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "39 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 77,
+   "gap": 78,
    "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (1 pages read)",
    "outcome": "changed",
    "published": {
@@ -33,19 +33,19 @@
     "changed": [],
     "removed": []
    },
-   "requests": 13,
+   "requests": 14,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "https://recht.nrw.de/lrgv/gesetz/17122026-justizgesetz-nordrhein-westfalen-justg-nrw"
+     "https://recht.nrw.de/lrgv/rechtsverordnung/19122026-hochschulzusammenarbeitsverordnung-hszavo"
     ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-17",
+   "snapshot": "2026-12-19",
    "source": "recht-nrw",
-   "started": "2026-12-18T07:03:46Z",
+   "started": "2026-12-19T07:00:23Z",
    "unexplained": 0,
    "verify": null
   }
