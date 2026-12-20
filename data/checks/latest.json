@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:46:12Z",
+ "generated": "2026-12-20T07:43:17Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
@@ -14,38 +14,36 @@
     "repo": 877,
     "source_in_scope": 908
    },
-   "check_id": "de-recht-nrw-20261219T070023Z",
+   "check_id": "de-recht-nrw-20261220T065932Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-19T07:01:38Z",
+   "finished": "2026-12-20T07:00:03Z",
    "flags": [
     {
-     "detail": "39 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "41 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
    "gap": 78,
-   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (1 pages read)",
-   "outcome": "changed",
+   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (0 pages read)",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 14,
+   "requests": 13,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/19122026-hochschulzusammenarbeitsverordnung-hszavo"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-19",
    "source": "recht-nrw",
-   "started": "2026-12-19T07:00:23Z",
+   "started": "2026-12-20T06:59:32Z",
    "unexplained": 0,
    "verify": null
   }
