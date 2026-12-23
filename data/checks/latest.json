@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:38:37Z",
+ "generated": "2026-12-23T07:38:41Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
    "attempt": 1,
@@ -12,20 +12,20 @@
     "newest_in_repo": "verordnung-ueber-die-gewaehrung-von-erschwerniszulagen",
     "pending": 47,
     "repo": 877,
-    "source_in_scope": 910
+    "source_in_scope": 912
    },
-   "check_id": "de-recht-nrw-20261222T070057Z",
+   "check_id": "de-recht-nrw-20261223T070115Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": null,
-   "finished": "2026-12-22T07:01:34Z",
+   "finished": "2026-12-23T07:01:51Z",
    "flags": [
     {
-     "detail": "41 acts new or changed at the source over 7 days ago are not here yet",
+     "detail": "49 acts new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
-   "gap": 80,
+   "gap": 82,
    "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (2 pages read)",
    "outcome": "changed",
    "published": {
@@ -38,15 +38,15 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "https://recht.nrw.de/lrgv/rechtsverordnung/22122026-foerderprogramm-kuehle-raeume-aufgabenuebertragungsverordnung-kuehle",
-     "https://recht.nrw.de/lrgv/rechtsverordnung/22122026-verordnung-zur-uebertragung-von-aufgaben-auf-die-nrwbank-als"
+     "https://recht.nrw.de/lrgv/gesetz/01012020-landesausfuehrungsgesetz-pflegeberufe-lagpflb",
+     "https://recht.nrw.de/lrgv/gesetz/01012021-gesetz-ueber-die-ausbildungsverguetung-fuer-auszubildende-der-einjaehrigen"
     ],
     "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-22",
    "source": "recht-nrw",
-   "started": "2026-12-22T07:00:57Z",
+   "started": "2026-12-23T07:01:15Z",
    "unexplained": 0,
    "verify": null
   }
