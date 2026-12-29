@@ -1,52 +1,35 @@
 {
- "generated": "2026-12-23T07:38:41Z",
+ "generated": "2026-12-29T15:05:28Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
-   "census": {
-    "current": 830,
-    "gone": 0,
-    "held": 877,
-    "newest_at_source": "https://recht.nrw.de/lrgv/rechtsverordnung/01082027-ausbildungs-und-pruefungsordnung-fuer-die-gymnasiale-oberstufe-und",
-    "newest_in_repo": "verordnung-ueber-die-gewaehrung-von-erschwerniszulagen",
-    "pending": 47,
-    "repo": 877,
-    "source_in_scope": 912
-   },
-   "check_id": "de-recht-nrw-20261223T070115Z",
+   "census": {},
+   "check_id": "de-recht-nrw-20261229T150103Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
-   "error": null,
-   "finished": "2026-12-23T07:01:51Z",
-   "flags": [
-    {
-     "detail": "49 acts new or changed at the source over 7 days ago are not here yet",
-     "flag": "publish-lag"
-    }
-   ],
-   "gap": 82,
-   "note": "RECHT.NRW's search index, as the builder listed it: Gesetze and Rechtsverordnungen whose current Fassung it shows (not historical; Rechtsverordnungen with no historical flag on /lrgv/ included); GV. NRW. issue entries are not consolidated acts and are left out. An entry whose address this repository does not hold is matched to its act by the Fassungen its page lists (2 pages read)",
-   "outcome": "changed",
+   "error": "KeyError: 'landesausfuehrungsgesetz-zum-sozialgesetzbuch-zwoelftes-buch'",
+   "finished": "2026-12-29T15:05:26Z",
+   "flags": [],
+   "gap": 101,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 15,
+   "requests": 105,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "https://recht.nrw.de/lrgv/gesetz/01012020-landesausfuehrungsgesetz-pflegeberufe-lagpflb",
-     "https://recht.nrw.de/lrgv/gesetz/01012021-gesetz-ueber-die-ausbildungsverguetung-fuer-auszubildende-der-einjaehrigen"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-22",
+   "snapshot": null,
    "source": "recht-nrw",
-   "started": "2026-12-23T07:01:15Z",
+   "started": "2026-12-29T15:01:03Z",
    "unexplained": 0,
    "verify": null
   }

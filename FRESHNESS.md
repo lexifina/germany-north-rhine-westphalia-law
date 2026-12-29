@@ -9,7 +9,6 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 ### RECHT.NRW (Ministerium des Innern des Landes Nordrhein-Westfalen) · `germany/north-rhine-westphalia/acts`
 
 - Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-23 07:01 UTC**.
-- Vorschriften hier: 877; aktuell gegenüber der Quelle: 830; an der Quelle geändert seit der Fassung hier: 47; nicht mehr an der Quelle: 0.
-- Nicht veröffentlicht: 82 (neu an der Quelle, hier noch nicht veröffentlicht: 30, tritt später in Kraft: 5, an der Quelle geändert seit der Fassung hier: 47); ohne Grund: 0.
+- Nicht veröffentlicht: 101 (neu an der Quelle, hier noch nicht veröffentlicht: 99, tritt später in Kraft: 2); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
