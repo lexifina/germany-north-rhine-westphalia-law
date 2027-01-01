@@ -9,6 +9,6 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 ### RECHT.NRW (Ministry of the Interior of North Rhine-Westphalia) · `germany/north-rhine-westphalia/acts`
 
 - The official source last read and every act held here checked against it: **2026-12-23 07:01 UTC**.
-- Not published: 101 (new at the source, not published here yet: 99, in force later: 2); with no reason: 0.
+- Not published: 105 (new at the source, not published here yet: 105); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).

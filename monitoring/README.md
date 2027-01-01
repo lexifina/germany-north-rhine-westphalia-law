@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Nordrhein-Westfalen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-29 15:05 UTC, RECHT.NRW (Ministerium des Innern des Landes Nordrhein-Westfalen): 105 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 101 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-01 15:05 UTC, RECHT.NRW (Ministerium des Innern des Landes Nordrhein-Westfalen): 110 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 105 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,17 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-01 15:01](checks/2027-01.md#de-recht-nrw-20270101t150106z) | recht-nrw | 110 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 14:01](checks/2027-01.md#de-recht-nrw-20270101t140105z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 13:01](checks/2027-01.md#de-recht-nrw-20270101t130104z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 12:01](checks/2027-01.md#de-recht-nrw-20270101t120104z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 11:01](checks/2027-01.md#de-recht-nrw-20270101t110104z) | recht-nrw | 110 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 10:01](checks/2027-01.md#de-recht-nrw-20270101t100104z) | recht-nrw | 110 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 09:01](checks/2027-01.md#de-recht-nrw-20270101t090104z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 08:01](checks/2027-01.md#de-recht-nrw-20270101t080105z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 05:01](checks/2027-01.md#de-recht-nrw-20270101t050106z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 11:01](checks/2026-12.md#de-recht-nrw-20261231t110105z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 05:01](checks/2026-12.md#de-recht-nrw-20261231t050114z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 15:01](checks/2026-12.md#de-recht-nrw-20261229t150103z) | recht-nrw | 105 | 0 | 0 | 0 | 101 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 14:01](checks/2026-12.md#de-recht-nrw-20261229t140103z) | recht-nrw | 107 | 0 | 0 | 0 | 103 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 13:01](checks/2026-12.md#de-recht-nrw-20261229t130103z) | recht-nrw | 107 | 0 | 0 | 0 | 103 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -48,9 +59,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-05 07:00](checks/2026-12.md#de-recht-nrw-20261205t070005z) | recht-nrw | 15 | 3 | 0 | 3 | 38 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-04 07:00](checks/2026-12.md#de-recht-nrw-20261204t070056z) | recht-nrw | 14 | 2 | 0 | 1 | 36 (0) | Änderungen gefunden `publish-lag` | — |
 | [2026-12-03 07:01](checks/2026-12.md#de-recht-nrw-20261203t070123z) | recht-nrw | 29 | 17 | 0 | 16 | 34 (0) | Änderungen gefunden `publish-lag` | — |
-| [2026-12-02 07:00](checks/2026-12.md#de-recht-nrw-20261202t070047z) | recht-nrw | 12 | 0 | 0 | 0 | 17 (0) | keine Änderung `publish-lag` | — |
-| [2026-12-01 07:00](checks/2026-12.md#de-recht-nrw-20261201t070045z) | recht-nrw | 12 | 0 | 0 | 0 | 17 (0) | keine Änderung `publish-lag` | — |
-| [2026-11-30 07:00](checks/2026-11.md#de-recht-nrw-20261130t070042z) | recht-nrw | 12 | 0 | 0 | 0 | 17 (0) | keine Änderung | — |
 
 ## Selbst prüfen
 

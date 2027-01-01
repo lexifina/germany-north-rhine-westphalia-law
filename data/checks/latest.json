@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-29T15:05:28Z",
+ "generated": "2027-01-01T15:05:57Z",
  "latest": {
   "recht-nrw|germany/north-rhine-westphalia/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "de-recht-nrw-20261229T150103Z",
+   "check_id": "de-recht-nrw-20270101T150106Z",
    "commits": null,
    "corpus": "germany/north-rhine-westphalia/acts",
    "error": "KeyError: 'landesausfuehrungsgesetz-zum-sozialgesetzbuch-zwoelftes-buch'",
-   "finished": "2026-12-29T15:05:26Z",
+   "finished": "2027-01-01T15:05:46Z",
    "flags": [],
-   "gap": 101,
+   "gap": 105,
    "note": null,
    "outcome": "failed",
    "published": {
@@ -19,7 +19,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 105,
+   "requests": 110,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "recht-nrw",
-   "started": "2026-12-29T15:01:03Z",
+   "started": "2027-01-01T15:01:06Z",
    "unexplained": 0,
    "verify": null
   }
