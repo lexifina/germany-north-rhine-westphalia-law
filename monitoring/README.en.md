@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for North Rhine-Westphalia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-01 15:05 UTC, RECHT.NRW (Ministry of the Interior of North Rhine-Westphalia): 110 addresses read; 0 added, 0 changed, 0 removed; the check failed; 105 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:05 UTC, RECHT.NRW (Ministry of the Interior of North Rhine-Westphalia): 109 addresses read; 0 added, 0 changed, 0 removed; the check failed; 105 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:01](checks/2027-01.md#de-recht-nrw-20270102t150110z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | the check failed | — |
+| [2027-01-02 14:01](checks/2027-01.md#de-recht-nrw-20270102t140111z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | the check failed | — |
+| [2027-01-02 13:01](checks/2027-01.md#de-recht-nrw-20270102t130109z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | the check failed | — |
+| [2027-01-02 12:01](checks/2027-01.md#de-recht-nrw-20270102t120106z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | the check failed | — |
+| [2027-01-02 11:01](checks/2027-01.md#de-recht-nrw-20270102t110102z) | recht-nrw | 110 | 0 | 0 | 0 | 105 (0) | the check failed | — |
+| [2027-01-02 10:01](checks/2027-01.md#de-recht-nrw-20270102t100103z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | the check failed | — |
+| [2027-01-02 08:01](checks/2027-01.md#de-recht-nrw-20270102t080103z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | the check failed | — |
+| [2027-01-02 07:08](checks/2027-01.md#de-recht-nrw-20270102t070857z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | the check failed | — |
 | [2027-01-01 15:01](checks/2027-01.md#de-recht-nrw-20270101t150106z) | recht-nrw | 110 | 0 | 0 | 0 | 105 (0) | the check failed | — |
 | [2027-01-01 14:01](checks/2027-01.md#de-recht-nrw-20270101t140105z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | the check failed | — |
 | [2027-01-01 13:01](checks/2027-01.md#de-recht-nrw-20270101t130104z) | recht-nrw | 109 | 0 | 0 | 0 | 105 (0) | the check failed | — |
@@ -58,7 +66,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 07:01](checks/2026-12.md#de-recht-nrw-20261206t070143z) | recht-nrw | 12 | 0 | 0 | 0 | 38 (0) | no change `publish-lag` | — |
 | [2026-12-05 07:00](checks/2026-12.md#de-recht-nrw-20261205t070005z) | recht-nrw | 15 | 3 | 0 | 3 | 38 (0) | changes found `publish-lag` | — |
 | [2026-12-04 07:00](checks/2026-12.md#de-recht-nrw-20261204t070056z) | recht-nrw | 14 | 2 | 0 | 1 | 36 (0) | changes found `publish-lag` | — |
-| [2026-12-03 07:01](checks/2026-12.md#de-recht-nrw-20261203t070123z) | recht-nrw | 29 | 17 | 0 | 16 | 34 (0) | changes found `publish-lag` | — |
 
 ## Check it yourself
 
